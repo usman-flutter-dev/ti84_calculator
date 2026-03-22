@@ -1,0 +1,22 @@
+
+
+ti84_calculator/
+├── lib/
+│   ├── main.dart
+│   ├── app/
+│   │   ├── bindings/
+│   │   │   └── app_binding.dart
+│   │   ├── controllers/
+│   │   │   └── calculator_controller.dart
+│   │   ├── views/
+│   │   │   ├── calculator_view.dart
+│   │   │   └── settings_view.dart
+│   │   └── routes/
+│   │       └── app_routes.dart
+├── assets/
+│   └── calculator/
+│       ├── index.html
+│       ├── css/styles.css
+│       └── js/main.js
+└── pubspec.yaml
+
